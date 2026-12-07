@@ -1,0 +1,155 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background-color: #faf7f5;
+  color: #1e293b;
+  line-height: 1.65;
+}
+
+header {
+  background: linear-gradient(135deg, #701a75, #be185d);
+  color: #ffffff;
+  text-align: center;
+  padding: 42px 20px;
+  border-bottom: 4px solid #38bdf8;
+}
+
+header h1 {
+  letter-spacing: 2px;
+  margin-bottom: 6px;
+}
+
+nav {
+  background-color: #4a044e;
+  text-align: center;
+  padding: 15px;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+nav a {
+  color: #fae8ff;
+  text-decoration: none;
+  margin: 0 12px;
+  padding: 7px 16px;
+  border-radius: 20px;
+  font-weight: bold;
+  transition: 0.3s;
+}
+
+nav a:hover {
+  background-color: #38bdf8;
+  color: #4a044e;
+}
+
+.hero {
+  background-color: #fdf4ff;
+  background-image: radial-gradient(rgba(190, 24, 93, 0.1) 2px, transparent 2px),
+                    radial-gradient(rgba(56, 189, 248, 0.16) 2px, transparent 2px);
+  background-size: 32px 32px;
+  background-position: 0 0, 16px 16px;
+  text-align: center;
+  padding: 60px 20px;
+  border-bottom: 3px solid #f5d0fe;
+}
+
+.hero h2 {
+  color: #831843;
+  margin-bottom: 12px;
+}
+
+.tombol {
+  display: inline-block;
+  background-color: #0284c7;
+  color: white;
+  padding: 12px 28px;
+  margin-top: 22px;
+  text-decoration: none;
+  border-radius: 25px;
+  font-weight: bold;
+  box-shadow: 0 4px 12px rgba(2, 132, 199, 0.35);
+  transition: transform 0.2s, background-color 0.2s;
+}
+
+.tombol:hover {
+  background-color: #0369a1;
+  transform: translateY(-3px);
+}
+
+.materi {
+  background-color: white;
+  max-width: 980px;
+  margin: 28px auto;
+  padding: 32px;
+  border-radius: 16px;
+  border-left: 6px solid #be185d;
+  box-shadow: 0 6px 18px rgba(112, 26, 117, 0.06);
+}
+
+.materi h2 {
+  color: #701a75;
+  margin-bottom: 16px;
+}
+
+.materi h3 {
+  color: #0284c7;
+  margin-bottom: 10px;
+}
+
+.materi ul {
+  padding-left: 25px;
+}
+
+.materi li {
+  margin-bottom: 8px;
+}
+
+.kartu-container {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+
+.kartu {
+  background-color: #fdf4ff;
+  border: 1px solid #f5d0fe;
+  border-top: 4px solid #0284c7;
+  padding: 22px;
+  flex: 1 1 240px;
+  border-radius: 14px;
+  transition: transform 0.25s, box-shadow 0.25s;
+}
+
+.kartu:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 18px rgba(190, 24, 93, 0.14);
+  background-color: #fae8ff;
+}
+
+.kartu img {
+  width: 100%;
+  max-width: 180px;
+  height: 180px;
+  object-fit: cover;
+  border-radius: 50%;
+  border: 3px solid #be185d;
+}
+
+.kartu h3 {
+  color: #701a75;
+  margin-top: 12px;
+}
+
+footer {
+  background-color: #4a044e;
+  color: #f5d0fe;
+  text-align: center;
+  padding: 25px;
+  margin-top: 45px;
+}
